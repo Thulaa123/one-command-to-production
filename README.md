@@ -1,6 +1,6 @@
 # Deploy ADK agents to Agent Runtime
 
-Step-by-step instructions. Lab link: https://www.skills.google/focuses/167203
+Step-by-step instructions. Lab link: [Deploy ADK agents to Agent Runtime](https://www.skills.google/focuses/167203?catalog_rank=%7B%22rank%22%3A3%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&parent=catalog&search_id=107861039)
 
 Each step has commands to copy into Cloud Shell, **✅ what you should see**, and **🛑 what to do if it fails**. Wait at each **🙋 Checkpoint** before moving on.
 
@@ -17,7 +17,7 @@ Each step has commands to copy into Cloud Shell, **✅ what you should see**, an
 
 ## Task 0. Start the lab and open the console
 
-**0.1** Open the lab: https://www.skills.google/focuses/167203 and click **Start Lab**.
+**0.1** Open the lab: [Deploy ADK agents to Agent Runtime](https://www.skills.google/focuses/167203?catalog_rank=%7B%22rank%22%3A3%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&parent=catalog&search_id=107861039) and click **Start Lab**.
 
 **0.2** Right-click **Open Google Cloud console** and choose **Open link in incognito window**.
 
